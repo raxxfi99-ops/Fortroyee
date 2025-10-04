@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday Troyee</title>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    * {margin:0;padding:0;box-sizing:border-box;}
+    body {
+      font-family:'Roboto',sans-serif;
+      /* ✅ REAL rose background */
+      background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+        url(15ed76eca31976ef86db5b8b9d7f90d1.jpg)
+        no-repeat center center fixed;
+      background-size:cover;
+      color:#fff;
+      overflow-x:hidden;
+      position:relative;
+    }
+    header {
+      text-align:center;
+      padding:60px 20px 40px;
+      z-index:2;
+      position:relative;
+    }
+    header h1 {
+      font-family:'Great Vibes',cursive;
+      font-size:4rem;
+      color:#ff4d6d;
+      text-shadow:2px 2px 8px #000;
+    }
+    .slideshow-container {
+      max-width:700px;
+      margin:40px auto;
+      position:relative;
+      border:5px solid #ff4d6d;
+      border-radius:15px;
+      overflow:hidden;
+      box-shadow:0 0 30px rgba(255,0,0,0.4);
+      z-index:2;
+    }
+    .slides {
+      display:none;
+      width:100%;
+    }
+    .quotes {
+      max-width:800px;
+      margin:40px auto;
+      text-align:center;
+      font-size:1.5rem;
+      font-style:italic;
+      color:#ffb3c1;
+      animation:fadein 4s infinite alternate;
+      z-index:2;
+      position:relative;
+    }
+    @keyframes fadein {
+      0%{opacity:0;}
+      100%{opacity:1;}
+    }
+    .paragraph {
+      max-width:900px;
+      margin:60px auto;
+      background:rgba(0,0,0,0.6);
+      padding:30px;
+      border-radius:15px;
+      line-height:1.8;
+      font-size:1.2rem;
+      color:#fff;
+      box-shadow:0 0 20px rgba(255,0,0,0.3);
+      z-index:2;
+      position:relative;
+    }
+    footer {
+      text-align:center;
+      padding:40px 20px;
+      font-size:1rem;
+      color:#aaa;
+      z-index:2;
+      position:relative;
+    }
+
+    /* ✅ Falling rose petals */
+    .petal {
+      position:fixed;
+      top:-10%;
+      width:30px;
+      height:30px;
+      background-image:url(7c40efcb71be41418893b50b46de477c.jpg); /* working transparent PNG */
+      background-size:cover;
+      opacity:0.9;
+      z-index:1; /* behind text */
+      animation:fall linear forwards;
+    }
+    @keyframes fall {
+      0% {
+        transform:translateY(0) rotate(0deg);
+        opacity:1;
+      }
+      100% {
+        transform:translateY(110vh) rotate(360deg);
+        opacity:0.6;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Happy Birthday Troyee ❤️</h1>
+  </header>
+
+  <!-- container for falling petals -->
+  <div class="petals"></div>
+
+  <div class="slideshow-container">
+    <img class="slides" src="1000008209.jpg" alt="Troyee 1">
+    <img class="slides" src="1000008279.jpg" alt="Troyee 2">
+	<img class="slides" src="1000008285.jpg" alt="Troyee 3">
+	<img class="slides" src="1000009169.jpg" alt="Troyee 4">
+	<img class="slides" src="1000009268.jpg" alt="Troyee 5">
+	<img class="slides" src="1000009734.jpg" alt="Troyee 6">
+	<img class="slides" src="1000009736.jpg" alt="Troyee 7">	
+  </div>
+
+  <div class="quotes" id="quote"></div>
+
+  <div class="paragraph">
+    <p>
+      My Dearest Troyee,
+      <br><br>
+      Happy birthday, my love. Every day since you came into my life, I have felt like the luckiest man alive. Even though distance sometimes separates us, my heart has never felt closer to anyone than it does to you. You are the reason my mornings begin with a smile and my nights end with gratitude. You are not only my love, but also my best friend, my safe place, and the most beautiful chapter of my life.
+      <br><br>
+      I never thought I would meet someone as special as you, someone whose soul fits perfectly with mine. You’ve taught me what true love feels like — not just in the happy moments, but also in patience, trust, and hope. Every time I think of you, I see not just the present, but the entire future I want to build. I dream of a life where we wake up next to each other every day, where our home is filled with laughter, warmth, and the sound of our children playing. I want to travel the world with you, to hold your hand as we explore new places, create memories, and grow old together.
+      <br><br>
+      You are my everything, Troyee. My heart beats stronger because of you, my dreams are brighter because you’re in them, and my purpose is clearer because you’re by my side. On your birthday, I just want you to know that I am completely, deeply, and endlessly in love with you. No matter how many miles may stand between us, I promise to love you fiercely, to stand by you through every high and low, and to build the life we both dream of — a life filled with love, adventure, and a forever we can call our own.
+      <br><br>
+      You are my heart, my happiness, and my forever. I love you more than words could ever express. Happy birthday, my darling Troyee.
+    </p>
+  </div>
+
+  <footer>
+    Made with ❤️ by Someone Who Loves You Forever
+  </footer>
+
+  <script>
+    // Slideshow
+    let slideIndex = 0;
+    const slides = document.getElementsByClassName("slides");
+    function showSlides() {
+      for (let i = 0; i < slides.length; i++) {
+        slides[i].style.display = "none";
+      }
+      slideIndex++;
+      if (slideIndex > slides.length) { slideIndex = 1; }
+      slides[slideIndex - 1].style.display = "block";
+      setTimeout(showSlides, 4000); // Change every 4 seconds
+    }
+    showSlides();
+
+    // Quotes
+    const quotes = [
+      "“Every love story is beautiful, but ours is my favorite.”",
+      "“Distance means so little when someone means so much.”",
+      "“You are my today and all of my tomorrows.”",
+      "“In you, I’ve found the love of my life and my closest friend.”"
+    ];
+    let quoteIndex = 0;
+    const quoteElement = document.getElementById('quote');
+    function showQuotes() {
+      quoteElement.innerText = quotes[quoteIndex];
+      quoteIndex = (quoteIndex + 1) % quotes.length;
+    }
+    showQuotes();
+    setInterval(showQuotes, 5000);
+
+    // Petal shower effect
+    function createPetal() {
+      const petal = document.createElement('div');
+      petal.classList.add('petal');
+      petal.style.left = Math.random() * 100 + 'vw';
+      const duration = Math.random() * 5 + 5; // 5-10s
+      petal.style.animationDuration = duration + 's';
+      const size = Math.random() * 15 + 15; // 15-30px
+      petal.style.width = size + 'px';
+      petal.style.height = size + 'px';
+      document.body.appendChild(petal);
+      setTimeout(() => petal.remove(), duration * 1000);
+    }
+    setInterval(createPetal, 300); // new petal every 0.3 sec
+  </script>
+</body>
+</html>
